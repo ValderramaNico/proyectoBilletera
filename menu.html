@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú</title>
+  <script defer src="./src/js/script.js"></script>
+  <script defer src="https://kit.fontawesome.com/944b203749.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/css/style.css" />
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar navbar-dark navbar-expand-md">
+    <div class="container">
+      <span class="navbar-brand">Alke Wallet</span>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="menuNav">
+        <a href="index.html" class="btnLogOut">
+          Cerrar sesión
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <div class="container">
+      <h2 class="mb-4 text-center py-4 text-light">Menú Principal</h2>
+      <h3 class="text-light text-center">Saldo actual:</h3>
+      <h4 class="text-light text-center">$<span id="saldo"></span></h4>
+      <div class="row justify-content-center mt-4 g-2">
+
+        <div class="col-12 col-md-4 d-flex justify-content-center">
+          <button onclick="redirigir('deposit.html')" class="btnMenuCard">
+            <div class="iconBox">
+              <i class="fa-solid fa-money-bill-transfer"></i>
+            </div>
+            <span>Depositar</span>
+          </button>
+        </div>
+
+        <div class="col-12 col-md-4 d-flex justify-content-center">
+          <button onclick="redirigir('sendmoney.html')" class="btnMenuCard">
+            <div class="iconBox ">
+              <i class="fa-solid fa-paper-plane"></i>
+            </div>
+            <span>Enviar Dinero</span>
+          </button>
+        </div>
+
+        <div class="col-12 col-md-4 d-flex justify-content-center">
+          <button onclick="redirigir('transactions.html')" class="btnMenuCard">
+            <div class="iconBox">
+              <i class="fa-solid fa-clock-rotate-left"></i>
+            </div>
+            <span>Movimientos</span>
+          </button>
+        </div>
+      </div>
+
+      <p id="mensaje" class="text-center mt-3"></p>
+    </div>
+  </main>
+</body>
+
+</html>

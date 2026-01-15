@@ -6,9 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alke Wallet</title>
 
-
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./src/css/style.css">
     <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
@@ -19,7 +18,7 @@
 
     <header class="bg-white shadow-sm py-3">
         <div class="container d-flex justify-content-between align-items-center">
-            <h2 class="text-primary">Alke Wallet</h2>
+            <h2>Alke Wallet</h2>
             <a href="login.html" class="btn">Iniciar sesión</a>
         </div>
     </header>
@@ -41,7 +40,7 @@
                     </div>
                 </div>
                 <div class="col-md-6 text-center">
-                    <img src="images/walletLoadingAnimation.gif" class="heroPng" alt="Wallet digital" />
+                    <img src="./src/images/walletLoadingAnimation.gif" class="heroPng" alt="Wallet digital" />
                 </div>
             </div>
         </div>
@@ -59,8 +58,8 @@
 
 
 
-            <div class="row mt-4">
-                <div class=" bg-white rounded" style="width: 14rem;">
+            <div class="row mt-4 d-flex justify-content-center g-4">
+                <div class="bg-white rounded me-4" style="width: 14rem;">
                     <animated-icons
                         src="https://animatedicons.co/get-icon?name=Online%20Banking&style=minimalistic&token=6c7c1540-f19d-40f6-94d7-a470875147fa"
                         trigger="loop"
@@ -84,7 +83,7 @@
                     </div>
                 </div>
 
-                <div class=" bg-white rounded" style="width: 14rem;">
+                <div class=" bg-white rounded me-4" style="width: 14rem;">
                     <animated-icons
                         src="https://animatedicons.co/get-icon?name=Income&style=minimalistic&token=ca37a84b-da2e-4cf2-8edd-d0210474f04d"
                         trigger="loop"
@@ -112,7 +111,7 @@
 
     </main>
 
-    <footer class="text-center mt-5 text-light">
+    <footer class="text-center mt-5 text-muted">
         <p>© 2026 Alke Wallet By Nicolás Valderrama</p>
     </footer>
 
