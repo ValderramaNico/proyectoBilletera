@@ -9,45 +9,52 @@
   <link rel="stylesheet" href="./src/css/style.css" />
 </head>
 
-<body class="container py-4">
-  <div class="d-flex justify-content-between align-items-center mb-4">
-    <h2 class="mb-0 text-light">Enviar dinero</h2>
-    <a href="menu.html" class="btnBack">Volver</a>
-  </div>
-  <div>
-    <ul class="list-group my-3" id="listaContactos"></ul>
-  </div>
-  <div>
-    <input type="number" id="montoEnvio" class="form-control my-3" placeholder="Monto a enviar" />
-    <button id="enviarBtn" class="btn btn-warning text-white d-none">
-      Enviar dinero
-    </button>
-    <div id="mensajeEnvio" class="mt-3"></div>
-  </div>
-  <button id="btnNuevoContacto" class="btn btn-outline-primary">
-    Agregar nuevo contacto
-  </button>
-  <div id="formContacto" class="card p-3 mt-3 d-none">
-    <h5>Nuevo contacto</h5>
-    <div class="mb-2">
-      <input type="text" id="nombreContacto" class="form-control" placeholder="Nombre y apellido" />
+<body>
+  <div class="container py-4">
+    <div class="row justify-content-center">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="mb-0 text-light">Enviar dinero</h2>
+        <a href="menu.html" class="btnBack">Volver</a>
+      </div>
+      <div class="col-12 col-md-8 col-lg-6">
+        <div>
+          <ul class="list-group my-3" id="listaContactos"></ul>
+        </div>
+        <div>
+          <input type="number" id="montoEnvio" class="form-control my-3" placeholder="Monto a enviar" />
+          <button id="enviarBtn" class="btn btn-warning text-white d-none">
+            Enviar dinero
+          </button>
+          <div id="mensajeEnvio" class="mt-3"></div>
+        </div>
+        <button id="btnNuevoContacto" class="btn btn-outline-primary">
+          Agregar nuevo contacto
+        </button>
+        <div id="formContacto" class="card p-3 mt-3 d-none">
+          <h5>Nuevo contacto</h5>
+          <div class="mb-2">
+            <input type="text" id="nombreContacto" class="form-control" placeholder="Nombre y apellido" />
+          </div>
+          <div class="mb-2">
+            <input type="text" id="cbuContacto" class="form-control" placeholder="CBU" />
+          </div>
+          <div class="mb-2">
+            <input type="text" id="aliasContacto" class="form-control" placeholder="Alias" />
+          </div>
+          <div class="mb-2">
+            <input type="text" id="bancoContacto" class="form-control" placeholder="Banco" />
+          </div>
+          <div class="d-flex gap-2">
+            <button id="guardarContacto" class="btn btn-success">Guardar</button>
+            <button id="cancelarContacto" class="btn btn-secondary">
+              Cancelar
+            </button>
+          </div>
+          <div id="msgContacto" class="mt-2"></div>
+        </div>
+      </div>
     </div>
-    <div class="mb-2">
-      <input type="text" id="cbuContacto" class="form-control" placeholder="CBU" />
-    </div>
-    <div class="mb-2">
-      <input type="text" id="aliasContacto" class="form-control" placeholder="Alias" />
-    </div>
-    <div class="mb-2">
-      <input type="text" id="bancoContacto" class="form-control" placeholder="Banco" />
-    </div>
-    <div class="d-flex gap-2">
-      <button id="guardarContacto" class="btn btn-success">Guardar</button>
-      <button id="cancelarContacto" class="btn btn-secondary">
-        Cancelar
-      </button>
-    </div>
-    <div id="msgContacto" class="mt-2"></div>
+
   </div>
 </body>
 
